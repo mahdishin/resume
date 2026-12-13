@@ -1,0 +1,682 @@
+/* ============================================================
+   custom-fa.css
+   Persian / RTL stylesheet for Mahdi Yar portfolio
+   Bootstrap 4 compatible
+   ============================================================ */
+
+
+/* ============================================================
+   1. PERSIAN FONT
+   ============================================================ */
+
+body.fa,
+body.fa p,
+body.fa h1,
+body.fa h2,
+body.fa h3,
+body.fa h4,
+body.fa h5,
+body.fa h6,
+body.fa a,
+body.fa button,
+body.fa input,
+body.fa textarea,
+body.fa label,
+body.fa span,
+body.fa li {
+    font-family: Vazir, Tahoma, sans-serif !important;
+}
+
+body.fa {
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+    direction: rtl;
+    text-align: right;
+    overflow-x: hidden;
+}
+
+
+/* ============================================================
+   2. GLOBAL RTL / OVERFLOW
+   ============================================================ */
+
+html[dir="rtl"] {
+    overflow-x: hidden;
+}
+
+body.fa img {
+    max-width: 100%;
+}
+
+body.fa .container,
+body.fa .container-fluid {
+    max-width: 100%;
+}
+
+
+/* ============================================================
+   3. TYPOGRAPHY
+   ============================================================ */
+
+body.fa p {
+    font-size: 16px !important;
+    line-height: 1.9 !important;
+}
+
+body.fa h1 {
+    font-size: 8rem !important;
+}
+
+body.fa h2 {
+    font-size: 2rem !important;
+}
+
+body.fa h3 {
+    font-size: 1.5rem !important;
+}
+
+body.fa h4,
+body.fa h5 {
+    font-size: 2.5rem !important;
+}
+
+body.fa .section-title p,
+body.fa .about_text p,
+body.fa .single-sevices p,
+body.fa .project-points li,
+body.fa .client-comment p {
+    line-height: 1.9 !important;
+}
+
+
+/* ============================================================
+   4. NAVBAR (RTL)
+   ============================================================ */
+
+body.fa .navbar {
+    direction: rtl;
+}
+
+body.fa .navbar-brand {
+    margin-right: 0;
+    margin-left: 1rem;
+}
+
+body.fa .navbar-nav {
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+}
+
+body.fa .navbar-nav .nav-link {
+    font-size: 15px !important;
+    padding-right: 1rem;
+    padding-left: 1rem;
+}
+
+body.fa .navbar-toggler {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.navbar {
+    align-items: center !important;
+}
+
+.navbar-nav {
+    align-items: center !important;
+}
+
+
+/* ============================================================
+   5. LANGUAGE TOGGLE (با پرچم پس‌زمینه)
+   ============================================================ */
+
+.lang-toggle {
+    position: relative;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 72px;
+    height: 36px;
+    padding: 0;
+    margin-left: 8px;
+    margin-right: 8px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    overflow: hidden;
+
+    color: #fff;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    transition: all 0.28s ease;
+    vertical-align: middle;
+}
+
+/* پرچم ایران وقتی سایت انگلیسی است */
+body:not(.fa) .lang-toggle {
+    background-image: url("../images/iran.png");
+}
+
+/* پرچم انگلیس وقتی سایت فارسی است */
+body.fa .lang-toggle {
+    background-image: url("../images/uk.png");
+    font-family: Vazir, Tahoma, sans-serif;
+}
+
+/* لایه تیره روی پرچم */
+.lang-toggle::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.42);
+    z-index: 1;
+    transition: background 0.25s ease;
+}
+
+.lang-toggle:hover::before {
+    background: rgba(0, 0, 0, 0.28);
+}
+
+.lang-toggle:hover {
+    transform: translateY(-1px);
+    border-color: rgba(192, 107, 255, 0.5);
+    box-shadow: 0 4px 14px rgba(149, 3, 247, 0.25);
+}
+
+/* متن روی پرچم */
+.lang-toggle .lang-label {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+    padding: 0;
+    background: transparent;
+    font-weight: 600;
+}
+
+/* اگر ایموجی پرچم بود مخفی شود */
+.lang-toggle .lang-flag {
+    display: none;
+}
+
+
+/* ============================================================
+   6. HOME / HERO
+   ============================================================ */
+
+body.fa .home-content {
+    direction: rtl;
+    text-align: center;
+}
+
+
+/* ============================================================
+   7. ABOUT
+   ============================================================ */
+
+body.fa #about {
+    direction: rtl;
+}
+
+body.fa #about .row {
+    direction: rtl;
+}
+
+@media (min-width: 992px) {
+    body.fa #about .row {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    body.fa #about .col-lg-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+body.fa .about_content_box {
+    text-align: right;
+    position: relative;
+    z-index: 2;
+}
+
+body.fa .about_text {
+    direction: rtl;
+    text-align: right;
+}
+
+body.fa .about_text p {
+    direction: rtl;
+    text-align: right;
+    font-size: 16px !important;
+}
+
+body.fa .about_img_box {
+    direction: ltr;
+}
+
+body.fa .about .about_img_box .about_img {
+    position: relative;
+    z-index: 1;
+}
+
+body.fa .about .about_img_box .about_img::after {
+    z-index: 0 !important;
+    pointer-events: none;
+}
+
+body.fa .about .about_img_box .about_img > * {
+    position: relative;
+    z-index: 1;
+}
+
+body.fa .experience_box {
+    left: auto !important;
+    right: 0 !important;
+}
+
+body.fa .about_content_box .y-button {
+    direction: rtl;
+}
+
+body.fa .mr-3 {
+    margin-right: 0 !important;
+    margin-left: 1rem !important;
+}
+
+
+/* ============================================================
+   8. SERVICES
+   ============================================================ */
+
+body.fa .services {
+    direction: rtl;
+}
+
+body.fa .services .section-title {
+    direction: rtl;
+    text-align: center;
+}
+
+body.fa .single-sevices {
+    direction: rtl;
+    text-align: right;
+}
+
+body.fa .single-sevices p {
+    direction: rtl;
+    text-align: right;
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+}
+
+body.fa .single-sevices .title {
+    font-size: 1.3rem !important;
+}
+
+
+/* ============================================================
+   9. SKILLS / COUNTS
+   ============================================================ */
+
+body.fa .counts {
+    direction: rtl;
+}
+
+body.fa .skill_box {
+    direction: rtl;
+    text-align: center;
+}
+
+
+/* ============================================================
+   10. SECTION TITLES
+   ============================================================ */
+
+body.fa .section-title {
+    direction: rtl;
+}
+
+body.fa .section-title .title {
+    font-size: 2.1rem !important;
+}
+
+body.fa .section-title p {
+    font-size: 16px !important;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* ============================================================
+   11. PORTFOLIO
+   ============================================================ */
+
+body.fa .portfolio {
+    direction: rtl;
+}
+
+body.fa .portfolio .section-title {
+    text-align: center;
+}
+
+body.fa .portfolio > .container > h4 {
+    text-align: center;
+}
+
+.project-points {
+    margin-top: 12px;
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.8;
+    padding-left: 18px;
+}
+
+body.fa .project-points {
+    direction: rtl;
+    text-align: right;
+    padding-left: 0;
+    padding-right: 18px;
+    font-size: 14.5px !important;
+}
+
+.project-points li {
+    margin-bottom: 7px;
+}
+
+.extra-points-wrapper {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.45s ease;
+}
+
+.extra-points-wrapper.open {
+    max-height: 2500px;
+}
+
+.show-more-btn {
+    background: transparent;
+    border: 1px solid #ddd;
+    color: #555;
+    padding: 8px 16px;
+    font-size: 14px !important;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 16px;
+    transition: all 0.3s ease;
+    width: 100%;
+    display: block;
+}
+
+.show-more-btn:hover {
+    background: #f5f5f5;
+    border-color: #ccc;
+}
+
+body.fa .show-more-btn {
+    direction: rtl;
+    font-size: 14px !important;
+}
+
+body.fa .project-btn {
+    direction: rtl;
+}
+
+
+/* ============================================================
+   12. PROJECT AREA
+   ============================================================ */
+
+body.fa .project-area {
+    direction: rtl;
+}
+
+body.fa .project-area .section-title {
+    text-align: right;
+}
+
+
+/* ============================================================
+   13. TESTIMONIALS
+   ============================================================ */
+
+body.fa .testi-area {
+    direction: rtl;
+}
+
+.client-info.d-flex {
+    gap: 15px;
+}
+
+body.fa .client-info.d-flex {
+    flex-direction: row-reverse;
+    direction: rtl;
+}
+
+body.fa .client-details {
+    text-align: right !important;
+}
+
+body.fa .client-details p {
+    text-align: right;
+}
+
+.client-img img.rounded-circle {
+    border: 3px solid #eee;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+body.fa .client-comment {
+    direction: rtl;
+    text-align: right;
+}
+
+body.fa .client-comment p {
+    font-size: 15.5px !important;
+    line-height: 1.9 !important;
+}
+
+
+/* ============================================================
+   14. CONTACT FORM
+   ============================================================ */
+
+body.fa .contact-area {
+    direction: rtl;
+}
+
+body.fa .contact-form {
+    direction: rtl;
+}
+
+body.fa .form-control {
+    direction: rtl;
+    text-align: right;
+    font-size: 15px !important;
+}
+
+body.fa .form-control::placeholder {
+    direction: rtl;
+    text-align: right;
+    font-size: 15px !important;
+}
+
+body.fa .form_button {
+    direction: rtl;
+}
+
+body.fa .contact-info {
+    direction: rtl;
+}
+
+
+/* ============================================================
+   15. FOOTER
+   ============================================================ */
+
+body.fa .footer {
+    direction: rtl;
+}
+
+body.fa .footer-list ul,
+body.fa .social_link ul {
+    direction: rtl;
+}
+
+body.fa .copyright_text {
+    direction: rtl;
+    text-align: center;
+    font-size: 14px !important;
+}
+
+@media (min-width: 992px) {
+    body.fa img[alt="Mahdi Yar Logo"] {
+        transform: scale(1.35);
+    }
+}
+
+
+/* ============================================================
+   16. SOUND TIP BANNER
+   ============================================================ */
+
+.sound-tip {
+    position: absolute;
+    bottom: 64px;
+    right: 12px;
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    background: rgba(149, 3, 247, 0.92);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 10px;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.sound-tip.show {
+    opacity: 1;
+    visibility: visible;
+    animation: tipBounce 0.7s ease-in-out infinite alternate;
+}
+
+.sound-tip.fade-out {
+    opacity: 0;
+    visibility: hidden;
+    animation: none;
+}
+
+.sound-tip i {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+@keyframes tipBounce {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-8px); }
+}
+
+body.fa .sound-tip {
+    font-family: Vazir, Tahoma, sans-serif;
+    font-size: 12.5px;
+    left: 12px;
+    right: auto;
+}
+
+
+/* ============================================================
+   17. MOBILE
+   ============================================================ */
+
+@media (max-width: 991.98px) {
+
+    body.fa #about .col-lg-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    body.fa .about_content_box {
+        margin-top: 30px;
+    }
+
+    body.fa .navbar-nav {
+        margin-right: 0 !important;
+        margin-left: 0 !important;
+    }
+
+    .lang-toggle {
+        width: 100%;
+        height: 42px;
+        margin: 10px 0 4px !important;
+        border-radius: 12px;
+        font-size: 14px;
+    }
+}
+
+
+/* ============================================================
+   18. SMALL MOBILE
+   ============================================================ */
+
+@media (max-width: 575.98px) {
+
+    body.fa h1 {
+        font-size: 6rem !important;
+    }
+
+    body.fa h2 {
+        font-size: 1.7rem !important;
+    }
+
+    body.fa h3 {
+        font-size: 1.4rem !important;
+    }
+
+    body.fa .section-title .title {
+        font-size: 1.8rem !important;
+    }
+
+    body.fa .about_text p,
+    body.fa .client-comment p {
+        font-size: 15px !important;
+    }
+
+    body.fa .single-sevices p {
+        font-size: 14.5px !important;
+    }
+
+    .sound-tip {
+        font-size: 11px;
+        padding: 7px 10px;
+        bottom: 58px;
+    }
+}
+
+/* ============================================================
+   END
+   ============================================================ */
