@@ -1,17 +1,17 @@
 
-# Personal Portfolio Website
+# Mahdi Yara. — Personal Portfolio
 
-A personal portfolio website built to showcase my development journey, technical skills, projects, and professional experience.
+A personal portfolio website showcasing my technical skills, development experience, projects, and professional journey.
 
 ## Overview
 
-This project serves as my personal online presence, providing an overview of my background and work as a software developer.
+This project is my personal online portfolio, designed to present my background and work as a software developer.
 
 ## Features
 
 - Personal introduction
-- Skills and technologies
-- Work experience
+- Technical skills and expertise
+- Professional experience
 - Education
 - Project showcase
 - Responsive design
@@ -25,10 +25,11 @@ This project serves as my personal online presence, providing an overview of my 
 
 ## Purpose
 
-The goal of this project is to create a professional, accessible, and easy-to-maintain portfolio that represents my work and development experience.
+To build a professional and accessible online presence that represents my development experience, technical interests, and ongoing projects.
 
 ## Author
 
-**Mahdi**
+**Mahdi Yar.**
 
-[GitHub](https://github.com/mahdishin)
+- GitHub: [@mahdishin](https://github.com/mahdishin)
+- Website: [mahdiyarahmadi.ir](https://mahdiyarahmadi.ir)
